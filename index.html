@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Helix Labs — Premium science-backed peptides. Lab-tested, pharmaceutical-grade. Tirzepatide, TB-500, Semax, MOTS-C, SS-31 and more."/>
+  <meta name="keywords" content="peptides, tirzepatide, TB-500, melanotan, semax, MOTS-C, SS-31, research peptides"/>
+  <title>Helix Labs | Premium Science-Backed Peptides</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2300E5C3'/><text y='22' x='7' font-size='18' fill='%2305080F'>⬡</text></svg>"/>
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Fontshare (Clash Display + Cabinet Grotesk) -->
+  <!-- <link rel="preconnect" href="https://api.fontshare.com"/> -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<header id="navbar">
+  <div class="nav-wrap">
+
+    <!-- LOGO -->
+     <img style="width: 170px;" src="images/logo.png">
+    
+
+    <!-- DESKTOP NAV LINKS (center) -->
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#products" class="nav-link">Products</a>
+      <a href="#why-us" class="nav-link">Science</a>
+      <a href="#testimonials" class="nav-link">Reviews</a>
+      <a href="pages/blog.html" class="nav-link">Blog</a>
+      <a href="pages/contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- RIGHT ACTIONS -->
+    <div class="nav-right">
+      <button class="nav-icon" aria-label="Search">
+        <i class="fas fa-magnifying-glass"></i>
+      </button>
+      <button class="nav-icon" aria-label="Cart">
+        <i class="fas fa-bag-shopping"></i>
+        <span class="cart-dot" aria-live="polite">0</span>
+      </button>
+      <a href="#products" class="btn btn-primary btn-sm d-none d-lg-flex">Shop Now</a>
+      <button class="ham" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- Mobile Drawer Overlay -->
+<div id="drawerOverlay" class="drawer-overlay"></div>
+
+<!-- Mobile Drawer -->
+<nav id="drawer" class="drawer" aria-label="Mobile navigation">
+  <div class="drawer-head">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark" style="width:32px;height:32px;border-radius:9px">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.8 5 10c0 2.76 1.35 5.2 3.4 6.7V20h7.2v-3.3C17.65 15.2 19 12.76 19 10c0-4.2-3.13-8-7-8z" fill="#05080F"/></svg>
+      </div>
+      <span class="logo-name">Helix Labs</span>
+    </a>
+    <button id="drawerClose" class="drawer-close" aria-label="Close menu">
+      <i class="fas fa-xmark"></i>
+    </button>
+  </div>
+  <div class="drawer-body">
+    <a href="#products" class="drawer-link">Products</a>
+    <a href="#why-us" class="drawer-link">Science</a>
+    <a href="#testimonials" class="drawer-link">Reviews</a>
+    <a href="pages/blog.html" class="drawer-link">Blog</a>
+    <a href="pages/contact.html" class="drawer-link">Contact</a>
+  </div>
+  <div class="drawer-foot">
+    <a href="#products" class="btn btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+    <div class="drawer-social">
+      <a href="#" class="drawer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============================================================
+     HERO SECTION
+============================================================ -->
+<section class="hero" id="home" aria-labelledby="hero-h1">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-particles" aria-hidden="true"></div>
+
+  <div class="container">
+
+    <!-- Left: Content -->
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        
+        
+      </div>
+
+      <h1 id="hero-h1">
+        <span class="h1-line">Unlock Your</span>
+        <span class="h1-gradient">Biology's Full</span>
+        <span class="h1-line">Potential</span>
+      </h1>
+
+      <p class="hero-desc">
+        Pharmaceutical-grade peptides, precision-dosed and independently verified.
+        Engineered for researchers and health optimizers who demand the very best.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">
+          <i class="fas fa-flask-vial" aria-hidden="true"></i> Shop Products
+        </a>
+        <a href="#why-us" class="btn btn-ghost">
+          <i class="fas fa-microscope" aria-hidden="true"></i> Our Science
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-n" data-count="99.9" data-suffix="%">0%</div>
+          <div class="stat-l">Avg. Purity</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n" data-count="14000" data-suffix="+">0</div>
+          <div class="stat-l">Customers</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n" data-count="48" data-suffix="hr">0</div>
+          <div class="stat-l">Ship Time</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Visual -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="visual-ring">
+        <div class="visual-ring-inner">
+          <div class="hero-product-img" style="animation:heroFloat 4s ease-in-out infinite">
+            <img src="images/Dtirzepatide copy.png" alt="Helix Labs Tirzepatide vial" width="240" height="240"
+                 style="border-radius:14px;animation:none"/>
+          </div>
+        </div>
+      </div>
+      <!-- Floating Info Cards -->
+      <div class="f-card fc1">
+        <div class="f-card-label">Purity Certificate</div>
+        <div class="f-card-val"><span class="f-card-accent">✓</span> 99.7% Verified</div>
+      </div>
+      <div class="f-card fc2">
+        <div class="f-card-label">Latest Batch</div>
+        <div class="f-card-val">COA: <span class="f-card-accent">#HL-041</span></div>
+      </div>
+      <div class="f-card fc3">
+        <div class="f-card-label">Dispatch</div>
+        <div class="f-card-val"><span class="f-card-accent">⚡</span> Same Day</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     TRUST BAR (scrolling)
+============================================================ -->
+<div class="trust-bar" aria-label="Trust indicators">
+  <div class="trust-track">
+    <!-- duplicate for seamless loop -->
+    <div class="trust-item"><i class="fas fa-vial-circle-check"></i> Third-Party Lab Tested</div>
+    <div class="trust-item"><i class="fas fa-truck-fast"></i> Discreet &amp; Fast Shipping</div>
+    <div class="trust-item"><i class="fas fa-lock"></i> 256-bit SSL Checkout</div>
+    <div class="trust-item"><i class="fas fa-rotate-left"></i> 30-Day Guarantee</div>
+    <div class="trust-item"><i class="fas fa-snowflake"></i> Cold-Chain Lyophilized</div>
+    <div class="trust-item"><i class="fas fa-shield-halved"></i> GMP Compliant</div>
+    <div class="trust-item"><i class="fas fa-star"></i> 4.9 / 5 Avg Rating</div>
+    <!-- duplicate -->
+    <div class="trust-item"><i class="fas fa-vial-circle-check"></i> Third-Party Lab Tested</div>
+    <div class="trust-item"><i class="fas fa-truck-fast"></i> Discreet &amp; Fast Shipping</div>
+    <div class="trust-item"><i class="fas fa-lock"></i> 256-bit SSL Checkout</div>
+    <div class="trust-item"><i class="fas fa-rotate-left"></i> 30-Day Guarantee</div>
+    <div class="trust-item"><i class="fas fa-snowflake"></i> Cold-Chain Lyophilized</div>
+    <div class="trust-item"><i class="fas fa-shield-halved"></i> GMP Compliant</div>
+    <div class="trust-item"><i class="fas fa-star"></i> 4.9 / 5 Avg Rating</div>
+  </div>
+</div>
+
+<!-- ============================================================
+     FEATURED PRODUCTS
+============================================================ -->
+<section id="products" class="products-sec sec" aria-labelledby="products-h2">
+  <div class="container">
+    <div class="products-head">
+      <div>
+        <div class="chip">Best Sellers</div>
+        <h2 class="sec-title" id="products-h2">Featured <span class="accent">Products</span></h2>
+        <p class="sec-sub" style="margin-bottom:0">Every vial independently tested. Full COAs available on request.</p>
+      </div>
+      <a href="#" class="btn btn-ghost">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- Tirzepatide -->
+      <article class="pcard reveal">
+        <div class="pcard-media">
+          <span class="pcard-tag tag-best">🔥 Best Seller</span>
+          <img src="images/Dtirzepatide copy.png
+          " alt="Tirzepatide 10mg — Helix Labs" width="148" loading="eager"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="sc">(248)</span></div>
+          <h3 class="pcard-name">Tirzepatide</h3>
+          <p class="pcard-desc">Dual GIP/GLP-1 receptor agonist. Studied for metabolic health and body composition research.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$89.00 <s>$109</s></div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- TB-500 -->
+      <article class="pcard reveal reveal-d1">
+        <div class="pcard-media">
+          <span class="pcard-tag tag-lab">Lab Verified</span>
+          <img src="images/Dtirzepatide copy.png" alt="TB-500 10mg — Helix Labs" width="148" loading="lazy"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="sc">(183)</span></div>
+          <h3 class="pcard-name">TB-500</h3>
+          <p class="pcard-desc">Thymosin Beta-4 fragment studied for tissue repair, regeneration, and inflammation modulation.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$74.00</div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Semax -->
+      <article class="pcard reveal reveal-d2">
+        <div class="pcard-media">
+          <span class="pcard-tag tag-new">New Batch</span>
+          <img src="images/Dtirzepatide copy.png" alt="Semax 10mg — Helix Labs" width="148" loading="lazy"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s" style="opacity:.45">★</span><span class="sc">(97)</span></div>
+          <h3 class="pcard-name">Semax</h3>
+          <p class="pcard-desc">ACTH-derived neuropeptide researched for cognitive enhancement, neuroprotection &amp; BDNF upregulation.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$69.00</div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- MOTS-C -->
+      <article class="pcard reveal">
+        <div class="pcard-media">
+          <img src="images/Dtirzepatide copy.png" alt="MOTS-C 10mg — Helix Labs" width="148" loading="lazy"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="sc">(62)</span></div>
+          <h3 class="pcard-name">MOTS-C</h3>
+          <p class="pcard-desc">Mitochondrial-derived peptide studied for metabolic regulation, insulin sensitivity, and longevity.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$79.00</div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- SS-31 -->
+      <article class="pcard reveal reveal-d1">
+        <div class="pcard-media">
+          <img src="images/Dtirzepatide copy.png" alt="SS-31 10mg — Helix Labs" width="148" loading="lazy"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s" style="opacity:.45">★</span><span class="sc">(44)</span></div>
+          <h3 class="pcard-name">SS-31</h3>
+          <p class="pcard-desc">Mitochondria-targeted antioxidant peptide researched for cardiac protection and mitochondrial function.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$84.00</div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Melanotan 2 -->
+      <article class="pcard reveal reveal-d2">
+        <div class="pcard-media">
+          <img src="images/Dtirzepatide copy.png" alt="Melanotan 2 10mg — Helix Labs" width="148" loading="lazy"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s" style="opacity:.35">★</span><span class="sc">(119)</span></div>
+          <h3 class="pcard-name">Melanotan 2</h3>
+          <p class="pcard-desc">Synthetic melanocortin analog studied for melanogenesis, photoprotection, and related research.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$59.00</div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Melanotan 3 -->
+      <article class="pcard reveal reveal-d2">
+        <div class="pcard-media">
+          <img src="images/Dtirzepatide copy.png" alt="Melanotan 2 10mg — Helix Labs" width="148" loading="lazy"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s" style="opacity:.35">★</span><span class="sc">(119)</span></div>
+          <h3 class="pcard-name">Melanotan 2</h3>
+          <p class="pcard-desc">Synthetic melanocortin analog studied for melanogenesis, photoprotection, and related research.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$59.00</div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+
+      <!-- Melanotan 4 -->
+      <article class="pcard reveal reveal-d2">
+        <div class="pcard-media">
+          <img src="images/Dtirzepatide copy.png" alt="Melanotan 2 10mg — Helix Labs" width="148" loading="lazy"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s" style="opacity:.35">★</span><span class="sc">(119)</span></div>
+          <h3 class="pcard-name">Melanotan 2</h3>
+          <p class="pcard-desc">Synthetic melanocortin analog studied for melanogenesis, photoprotection, and related research.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$59.00</div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Melanotan 5 -->
+      <article class="pcard reveal reveal-d2">
+        <div class="pcard-media">
+          <img src="images/Dtirzepatide copy.png" alt="Melanotan 2 10mg — Helix Labs" width="148" loading="lazy"/>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s" style="opacity:.35">★</span><span class="sc">(119)</span></div>
+          <h3 class="pcard-name">Melanotan 2</h3>
+          <p class="pcard-desc">Synthetic melanocortin analog studied for melanogenesis, photoprotection, and related research.</p>
+          <div class="pcard-footer">
+            <div class="pcard-price">$59.00</div>
+            <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY CHOOSE US
+============================================================ -->
+<section id="why-us" class="why-sec sec" aria-labelledby="why-h2">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="chip">Why Helix Labs</div>
+      <h2 class="sec-title" id="why-h2">Science Without <span class="accent">Compromise</span></h2>
+      <p class="sec-sub mx-auto" style="text-align:center">We hold ourselves to the highest standards — from synthesis to your door.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-num">01</div>
+        <div class="why-icon"><i class="fas fa-vial-circle-check"></i></div>
+        <h3 class="why-title">≥99% Purity Guarantee</h3>
+        <p class="why-desc">Every batch tested by independent, accredited third-party labs. Full Certificates of Analysis available for every product, every batch.</p>
+      </div>
+      <div class="why-card reveal reveal-d1">
+        <div class="why-num">02</div>
+        <div class="why-icon"><i class="fas fa-snowflake"></i></div>
+        <h3 class="why-title">Cold-Chain Lyophilized</h3>
+        <p class="why-desc">Freeze-dried for maximum stability and shelf life. Shipped with temperature-controlled packaging to preserve peptide integrity.</p>
+      </div>
+      <div class="why-card reveal reveal-d2">
+        <div class="why-num">03</div>
+        <div class="why-icon"><i class="fas fa-bolt-lightning"></i></div>
+        <h3 class="why-title">48-Hour Dispatch</h3>
+        <p class="why-desc">Orders placed before 2PM ship same day. Fully tracked, discreetly packaged with no identifying external labels.</p>
+      </div>
+      <div class="why-card reveal reveal-d3">
+        <div class="why-num">04</div>
+        <div class="why-icon"><i class="fas fa-lock"></i></div>
+        <h3 class="why-title">Encrypted Checkout</h3>
+        <p class="why-desc">Bank-level 256-bit SSL encryption. Multiple secure payment methods accepted, including cryptocurrency for full privacy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS
+============================================================ -->
+<section id="testimonials" class="testi-sec sec" aria-labelledby="testi-h2">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="chip">Customer Reviews</div>
+      <h2 class="sec-title" id="testi-h2">Trusted by <span class="accent">Researchers</span></h2>
+      <p class="sec-sub mx-auto" style="text-align:center">Thousands of scientists and biohackers rely on Helix Labs quality.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="tcard reveal">
+        <div class="tcard-top">
+          <div class="tcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span></div>
+          <div class="quote-icon">"</div>
+        </div>
+        <p class="tcard-text">Ordered TB-500 for a recovery study. The COA matched exactly — 99.4% purity. Packaging was impeccable and arrived in perfect condition within 36 hours.</p>
+        <div class="tcard-author">
+          <div class="t-avatar">DR</div>
+          <div>
+            <div class="t-name">Dr. R. Chambers</div>
+            <div class="t-role">Sports Medicine Researcher</div>
+            <div class="t-verified"><i class="fas fa-circle-check"></i> Verified Purchase</div>
+          </div>
+        </div>
+      </div>
+      <div class="tcard reveal reveal-d1">
+        <div class="tcard-top">
+          <div class="tcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span></div>
+          <div class="quote-icon">"</div>
+        </div>
+        <p class="tcard-text">I've sourced peptides from six vendors. Helix Labs is in a different league entirely. The MOTS-C batch was pristine. Support answered my technical questions with real depth.</p>
+        <div class="tcard-author">
+          <div class="t-avatar">MK</div>
+          <div>
+            <div class="t-name">Marcus K.</div>
+            <div class="t-role">Longevity Researcher, Boston</div>
+            <div class="t-verified"><i class="fas fa-circle-check"></i> Verified Purchase</div>
+          </div>
+        </div>
+      </div>
+      <div class="tcard reveal reveal-d2">
+        <div class="tcard-top">
+          <div class="tcard-stars"><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span><span class="s">★</span></div>
+          <div class="quote-icon">"</div>
+        </div>
+        <p class="tcard-text">Semax arrived within 2 days, completely intact. The lyophilized powder was pristine — no discolouration, no clumping. This is my go-to supplier now.</p>
+        <div class="tcard-author">
+          <div class="t-avatar">SL</div>
+          <div>
+            <div class="t-name">Dr. S. Laurent</div>
+            <div class="t-role">Neuroscience Lab Director</div>
+            <div class="t-verified"><i class="fas fa-circle-check"></i> Verified Purchase</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rating summary -->
+    <div class="d-flex justify-content-center align-items-center gap-4 mt-5 flex-wrap" style="padding-top:40px;border-top:1px solid var(--border2)">
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="display:flex;gap:2px"><span class="s" style="font-size:1.1rem">★</span><span class="s" style="font-size:1.1rem">★</span><span class="s" style="font-size:1.1rem">★</span><span class="s" style="font-size:1.1rem">★</span><span class="s" style="font-size:1.1rem">★</span></div>
+        <span style="font-family:var(--font-head);font-weight:700;font-size:1.5rem">4.9</span>
+        <span class="muted" style="font-size:.85rem">/ 5.0 average</span>
+      </div>
+      <div style="width:1px;height:30px;background:var(--border2)"></div>
+      <div class="muted" style="font-size:.9rem">Based on <strong style="color:var(--text)">2,400+</strong> verified reviews</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SOCIAL / COMMUNITY
+============================================================ -->
+<section class="social-sec sec" aria-labelledby="social-h2">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="chip">Community</div>
+      <h2 class="sec-title" id="social-h2">Join Our <span class="accent">Community</span></h2>
+      <p class="sec-sub mx-auto" style="text-align:center">Follow us for new batch alerts, research updates, and exclusive community offers.</p>
+    </div>
+    <div class="social-grid">
+      <a href="#" class="social-card reveal sc-ig" target="_blank" rel="noopener">
+        <div class="social-icon-wrap"><i class="fab fa-instagram"></i></div>
+        <div class="social-platform">Instagram</div>
+        <div class="social-handle">@helixlabs</div>
+        <div class="social-count">18.4K</div>
+        <div class="social-btn-row"><i class="fas fa-plus"></i> Follow</div>
+      </a>
+      <a href="#" class="social-card reveal reveal-d1 sc-tw" target="_blank" rel="noopener">
+        <div class="social-icon-wrap"><i class="fab fa-x-twitter"></i></div>
+        <div class="social-platform">Twitter / X</div>
+        <div class="social-handle">@helixlabs</div>
+        <div class="social-count">9.2K</div>
+        <div class="social-btn-row"><i class="fas fa-plus"></i> Follow</div>
+      </a>
+      <a href="#" class="social-card reveal reveal-d2 sc-yt" target="_blank" rel="noopener">
+        <div class="social-icon-wrap"><i class="fab fa-youtube"></i></div>
+        <div class="social-platform">YouTube</div>
+        <div class="social-handle">Helix Labs Official</div>
+        <div class="social-count">5.1K</div>
+        <div class="social-btn-row"><i class="fas fa-plus"></i> Subscribe</div>
+      </a>
+      <a href="#" class="social-card reveal reveal-d3 sc-dc" target="_blank" rel="noopener">
+        <div class="social-icon-wrap"><i class="fab fa-discord"></i></div>
+        <div class="social-platform">Discord</div>
+        <div class="social-handle">Research Community</div>
+        <div class="social-count">3.8K</div>
+        <div class="social-btn-row"><i class="fas fa-plus"></i> Join</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     NEWSLETTER
+============================================================ -->
+<section class="nl-sec sec" aria-labelledby="nl-h2">
+  <div class="container">
+    <div class="nl-box reveal">
+      <div class="chip">Exclusive Offer</div>
+      <h2 id="nl-h2">Get <span class="accent">10% Off</span> Your First Order</h2>
+      <p>Subscribe for new batch alerts, research updates, and subscriber-only discounts.</p>
+      <form class="nl-form" novalidate aria-label="Newsletter signup">
+        <label for="nl-email" class="visually-hidden">Email address</label>
+        <input type="email" id="nl-email" class="nl-input" placeholder="your@email.com" required autocomplete="email"/>
+        <button type="submit" class="btn btn-primary">Subscribe <i class="fas fa-arrow-right"></i></button>
+      </form>
+      <p class="nl-note"><i class="fas fa-lock"></i> No spam. Unsubscribe anytime. We never share your data.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:4px">
+          <div class="logo-mark">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.8 5 10c0 2.76 1.35 5.2 3.4 6.7V20h7.2v-3.3C17.65 15.2 19 12.76 19 10c0-4.2-3.13-8-7-8z" fill="#05080F"/></svg>
+          </div>
+          <div class="logo-text"><span class="logo-name">Helix Labs</span></div>
+        </a>
+        <p>Premium, science-backed peptides manufactured to the highest pharmaceutical standards. For research use only.</p>
+        <div class="footer-socials">
+          <a href="#" class="fsoc" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="fsoc" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="fsoc" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="fsoc" aria-label="Discord"><i class="fab fa-discord"></i></a>
+        </div>
+      </div>
+
+      <!-- Products -->
+      <div class="footer-col">
+        <h5>Products</h5>
+        <ul>
+          <li><a href="#">Tirzepatide</a></li>
+          <li><a href="#">TB-500</a></li>
+          <li><a href="#">Semax</a></li>
+          <li><a href="#">MOTS-C</a></li>
+          <li><a href="#">SS-31</a></li>
+          <li><a href="#">Melanotan 2</a></li>
+          <li><a href="#">5-Amino-1</a></li>
+          <li><a href="#" style="color:var(--accent)">View All →</a></li>
+        </ul>
+      </div>
+
+      <!-- Information -->
+      <div class="footer-col">
+        <h5>Information</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="pages/blog.html">Blog &amp; Research</a></li>
+          <li><a href="#">Lab Certificates (COAs)</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul class="footer-contact">
+          <li><i class="fas fa-envelope"></i><a href="mailto:support@helixlabs.com">support@helixlabs.com</a></li>
+          <li><i class="fas fa-clock"></i><span>Mon–Fri: 9AM – 5PM EST</span></li>
+          <li><i class="fas fa-shield-halved"></i><span>Secure &amp; encrypted ordering</span></li>
+        </ul>
+        <div style="margin-top:20px">
+          <a href="pages/contact.html" class="btn btn-ghost btn-sm">
+            <i class="fas fa-paper-plane"></i> Contact Us
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="disclaimer">
+      ⚠️ All products sold by Helix Labs are strictly for <strong>research and laboratory use only</strong>. Not intended for human consumption. Not evaluated by the FDA. Must be 18+ to purchase.
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Dev- Shofiqur | All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

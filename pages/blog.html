@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Blog & Research — Helix Labs</title>
+  <meta name="description" content="Latest peptide research, guides, and science updates from Helix Labs."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2300E5C3'/><text y='22' x='7' font-size='18' fill='%2305080F'>⬡</text></svg>"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <style>
+    .page-hero{padding:140px 0 72px;text-align:center;background:radial-gradient(ellipse 60% 60% at 50% 0%,rgba(0,229,195,.08) 0%,transparent 70%)}
+    .page-hero h1{font-family:var(--font-head);font-size:clamp(2.4rem,5vw,3.4rem);font-weight:700;letter-spacing:-.03em}
+    .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-bottom:80px}
+    .bcard{background:var(--surface);border:1px solid var(--border2);border-radius:var(--radius);overflow:hidden;transition:all .3s var(--ease)}
+    .bcard:hover{border-color:var(--border);transform:translateY(-6px);box-shadow:var(--shadow-sm)}
+    .bcard-img{height:180px;background:linear-gradient(135deg,var(--bg3),var(--surface2));display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:var(--accent);opacity:.4}
+    .bcard-body{padding:22px}
+    .bcat{display:inline-block;font-family:var(--font-head);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-glow);border:1px solid var(--border);padding:4px 12px;border-radius:100px;margin-bottom:12px}
+    .bcard-title{font-family:var(--font-head);font-size:1.05rem;font-weight:700;margin-bottom:8px;line-height:1.35}
+    .bcard-title a{color:var(--text);transition:color .2s}
+    .bcard-title a:hover{color:var(--accent)}
+    .bcard-excerpt{font-size:.83rem;color:var(--text2);line-height:1.65;margin-bottom:16px}
+    .bcard-meta{display:flex;align-items:center;justify-content:space-between;font-size:.75rem;color:var(--text2)}
+    .bcard-meta i{margin-right:4px;color:var(--accent)}
+    .read-more{color:var(--accent);font-size:.78rem;font-weight:600;display:flex;align-items:center;gap:4px;transition:gap .2s}
+    .read-more:hover{gap:8px;color:var(--accent)}
+    @media(max-width:768px){.blog-grid{grid-template-columns:1fr}}
+    @media(max-width:991px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <!-- Navbar (same as index) -->
+  <header id="navbar">
+    <div class="nav-wrap">
+      <a href="../index.html" class="nav-logo">
+        <div class="logo-mark"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8 2 5 6 5 10c0 2.5 1.2 4.7 3 6.1V20h8v-3.9c1.8-1.4 3-3.6 3-6.1 0-4-3-8-7-8z" fill="#05080F"/><circle cx="12" cy="10" r="3" fill="#05080F" opacity=".6"/></svg></div>
+        <div class="logo-text"><span class="logo-name">Helix Labs</span><span class="logo-tagline">Peptide Science</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#products" class="nav-link">Products</a>
+        <a href="../index.html#why-us" class="nav-link">Science</a>
+        <a href="../index.html#testimonials" class="nav-link">Reviews</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <div class="nav-icon"><i class="fas fa-magnifying-glass"></i></div>
+        <div class="nav-icon"><i class="fas fa-bag-shopping"></i><span class="cart-dot">0</span></div>
+        <a href="../index.html#products" class="btn btn-primary btn-sm d-none d-lg-flex">Shop Now</a>
+        <button class="ham" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div id="drawerOverlay" class="drawer-overlay"></div>
+  <nav id="drawer" class="drawer">
+    <div class="drawer-head">
+      <a href="../index.html" class="nav-logo"><div class="logo-mark" style="width:32px;height:32px;border-radius:9px"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8 2 5 6 5 10c0 2.5 1.2 4.7 3 6.1V20h8v-3.9c1.8-1.4 3-3.6 3-6.1 0-4-3-8-7-8z" fill="#05080F"/></svg></div><span class="logo-name">Helix Labs</span></a>
+      <button id="drawerClose" class="drawer-close"><i class="fas fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body">
+      <a href="../index.html#products" class="drawer-link">Products</a>
+      <a href="../index.html#why-us" class="drawer-link">Science</a>
+      <a href="../index.html#testimonials" class="drawer-link">Reviews</a>
+      <a href="blog.html" class="drawer-link active">Blog</a>
+      <a href="contact.html" class="drawer-link">Contact</a>
+    </div>
+    <div class="drawer-foot">
+      <a href="../index.html#products" class="btn btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+      <div class="drawer-social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <div class="chip">Research & Insights</div>
+        <h1>Blog & <span class="accent">Science</span></h1>
+        <p class="muted mt-3" style="font-size:1.05rem;max-width:500px;margin:12px auto 0">Latest research, peptide guides, and science-backed insights from our team.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="blog-grid">
+        <!-- Post 1 -->
+        <article class="bcard reveal">
+          <div class="bcard-img"><i class="fas fa-dna"></i></div>
+          <div class="bcard-body">
+            <span class="bcat">Research</span>
+            <h2 class="bcard-title"><a href="#">How Tirzepatide Works: A Dual-Receptor Deep Dive</a></h2>
+            <p class="bcard-excerpt">We break down the GIP/GLP-1 dual agonist mechanism, comparing it to single-receptor analogs and what the data says about metabolic outcomes.</p>
+            <div class="bcard-meta">
+              <span><i class="fas fa-calendar"></i>Jan 20, 2025</span>
+              <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <!-- Post 2 -->
+        <article class="bcard reveal reveal-d1">
+          <div class="bcard-img"><i class="fas fa-shield-halved"></i></div>
+          <div class="bcard-body">
+            <span class="bcat">Recovery</span>
+            <h2 class="bcard-title"><a href="#">TB-500 and Tissue Repair: What the Research Actually Shows</a></h2>
+            <p class="bcard-excerpt">A comprehensive review of Thymosin Beta-4 literature — from actin dynamics to inflammation modulation and wound healing applications.</p>
+            <div class="bcard-meta">
+              <span><i class="fas fa-calendar"></i>Feb 5, 2025</span>
+              <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <!-- Post 3 -->
+        <article class="bcard reveal reveal-d2">
+          <div class="bcard-img"><i class="fas fa-brain"></i></div>
+          <div class="bcard-body">
+            <span class="bcat">Cognitive</span>
+            <h2 class="bcard-title"><a href="#">Semax: ACTH Fragment with Neuroprotective Potential</a></h2>
+            <p class="bcard-excerpt">Originally developed in Russia, Semax has shown compelling data on BDNF upregulation and stroke recovery. We look at what current research supports.</p>
+            <div class="bcard-meta">
+              <span><i class="fas fa-calendar"></i>Feb 18, 2025</span>
+              <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <!-- Post 4 -->
+        <article class="bcard reveal">
+          <div class="bcard-img"><i class="fas fa-bolt"></i></div>
+          <div class="bcard-body">
+            <span class="bcat">Longevity</span>
+            <h2 class="bcard-title"><a href="#">MOTS-C: The Mitochondrial Peptide Changing Longevity Research</a></h2>
+            <p class="bcard-excerpt">Derived from mitochondrial DNA, MOTS-C regulates metabolic homeostasis and has shown remarkable results in animal models of aging.</p>
+            <div class="bcard-meta">
+              <span><i class="fas fa-calendar"></i>Mar 2, 2025</span>
+              <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <!-- Post 5 -->
+        <article class="bcard reveal reveal-d1">
+          <div class="bcard-img"><i class="fas fa-heart-pulse"></i></div>
+          <div class="bcard-body">
+            <span class="bcat">Cardiology</span>
+            <h2 class="bcard-title"><a href="#">SS-31: Targeting Mitochondria to Protect the Heart</a></h2>
+            <p class="bcard-excerpt">This tetrapeptide selectively partitions to the inner mitochondrial membrane. We explore its cardioprotective effects and emerging clinical relevance.</p>
+            <div class="bcard-meta">
+              <span><i class="fas fa-calendar"></i>Mar 14, 2025</span>
+              <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <!-- Post 6 -->
+        <article class="bcard reveal reveal-d2">
+          <div class="bcard-img"><i class="fas fa-vial"></i></div>
+          <div class="bcard-body">
+            <span class="bcat">Guide</span>
+            <h2 class="bcard-title"><a href="#">How to Read a Peptide COA: A Researcher's Checklist</a></h2>
+            <p class="bcard-excerpt">Not all Certificates of Analysis are created equal. We walk you through what to look for, what red flags mean, and how to verify lab accreditation.</p>
+            <div class="bcard-meta">
+              <span><i class="fas fa-calendar"></i>Mar 28, 2025</span>
+              <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo"><div class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8 2 5 6 5 10c0 2.5 1.2 4.7 3 6.1V20h8v-3.9c1.8-1.4 3-3.6 3-6.1 0-4-3-8-7-8z" fill="#05080F"/></svg></div><div class="logo-text"><span class="logo-name">Helix Labs</span></div></a>
+          <p>Premium, science-backed peptides. For research use only.</p>
+          <div class="footer-socials">
+            <a href="#" class="fsoc"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="fsoc"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="fsoc"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="fsoc"><i class="fab fa-discord"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h5>Products</h5><ul><li><a href="#">Tirzepatide</a></li><li><a href="#">TB-500</a></li><li><a href="#">Semax</a></li><li><a href="#">MOTS-C</a></li><li><a href="#">SS-31</a></li><li><a href="#">Melanotan 2</a></li></ul></div>
+        <div class="footer-col"><h5>Company</h5><ul><li><a href="#">About Us</a></li><li><a href="blog.html">Blog</a></li><li><a href="#">Lab COAs</a></li><li><a href="#">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h5>Contact</h5><ul class="footer-contact"><li><i class="fas fa-envelope"></i><a href="mailto:support@helixlabs.com">support@helixlabs.com</a></li><li><i class="fas fa-clock"></i><span>Mon–Fri: 9AM–5PM EST</span></li></ul></div>
+      </div>
+      <div class="disclaimer">⚠️ All products sold by Helix Labs are strictly for research and laboratory use only. Not for human consumption. Not evaluated by the FDA.</div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Dev- Shofiqur | All rights reserved.</p>
+        <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
